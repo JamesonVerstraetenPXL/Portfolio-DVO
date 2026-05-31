@@ -2,6 +2,7 @@
 import { computed, nextTick, onMounted, onUnmounted, ref } from 'vue';
 import AboutSection from './components/AboutSection.vue';
 import ContactSection from './components/ContactSection.vue';
+import FreeSection from './components/FreeSection.vue';
 import HomeSection from './components/HomeSection.vue';
 import ProjectsSection from './components/ProjectsSection.vue';
 import WplArchiveSection from './components/WplArchiveSection.vue';
@@ -17,6 +18,7 @@ const mainSections = [
   { id: 'projects', label: 'Projecten' },
   { id: 'wpl2-case', label: 'WPL2 case' },
   { id: 'contact', label: 'Contact' },
+  { id: 'free', label: 'Vrije sectie' },
 ];
 
 const currentYear = computed(() => new Date().getFullYear());
@@ -85,6 +87,7 @@ onUnmounted(() => {
     <ProjectsSection :projects="portfolio.projects" />
     <WplCaseSection :case-study="portfolio.wpl2Case" />
     <ContactSection :contact="portfolio.contact" />
+    <FreeSection :free-section="portfolio.freeSection" />
   </main>
 
   <main v-else>

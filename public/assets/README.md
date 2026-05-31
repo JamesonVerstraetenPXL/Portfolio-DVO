@@ -11,6 +11,9 @@ Put your portfolio files here. Files in `public/assets` can be used directly wit
 - `wpl1/cv-dashboard-home.png` for the WPL1 dashboard home screenshot
 - `wpl1/cv-dashboard-profile.png` for the WPL1 dashboard profile screenshot
 - `wpl1/cv-dashboard-moodboard.png` for the WPL1 moodboard screenshot
+- `crochet/crochet-1.jpg` for the first crochet photo
+- `crochet/crochet-2.jpg` for the second crochet photo
+- `crochet/crochet-3.jpg` for the third crochet photo
 - `wpl2/eindpresentatie.pdf`
 - `wpl2/deliverables.pdf`
 - `wpl2/resultaat.pdf`

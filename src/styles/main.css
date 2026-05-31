@@ -546,6 +546,42 @@ p {
   background: rgb(255 255 255 / 0.08);
 }
 
+.crochet-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 3vw, 1.5rem);
+}
+
+.crochet-photo {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 0.0625rem solid var(--color-line);
+  border-radius: var(--radius);
+  background: rgb(255 255 255 / 0.08);
+  box-shadow: 0 1rem 2rem rgb(5 3 10 / 0.22);
+}
+
+.crochet-photo img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center;
+  background: rgb(255 255 255 / 0.04);
+}
+
+.crochet-photo div {
+  padding: clamp(1rem, 2vw, 1.25rem);
+}
+
+.crochet-photo h3 {
+  font-size: var(--step-1);
+}
+
+.crochet-photo p {
+  margin-bottom: 0;
+}
+
 .modal-backdrop {
   position: fixed;
   z-index: 30;
@@ -746,7 +782,8 @@ p {
   .wpl-detail,
   .project-grid,
   .case-grid,
-  .free-grid {
+  .free-grid,
+  .crochet-gallery {
     grid-template-columns: 1fr;
   }
 

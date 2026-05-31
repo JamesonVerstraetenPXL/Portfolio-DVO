@@ -156,24 +156,27 @@ export const portfolio = {
     location: 'Belgie',
   },
   freeSection: {
-    title: 'Interesses en groei',
+    title: 'Crochet Studio',
     intro:
-      'Naast de verplichte projectonderdelen wil ik in mijn portfolio ook tonen waar mijn interesse ligt en hoe ik mezelf verder wil ontwikkelen als digital designer.',
-    items: [
+      'Naast development en design ben ik graag creatief bezig met crochet. Het is een rustige maar technische hobby waarin ik patronen lees, stappen plan, fouten verbeter en uiteindelijk iets tastbaars maak.',
+    gallery: [
       {
-        title: 'Frontend en interactie',
-        text:
-          'Ik ben vooral geinteresseerd in de manier waarop ontwerp tot leven komt in de browser. Kleine interacties, duidelijke states, goede spacing en responsieve layouts maken voor mij een groot verschil. Daarom wil ik mij verder verdiepen in Vue, moderne CSS en toegankelijk bouwen.',
+        title: 'Eevee keychain',
+        description: 'Een kleine crochet keychain met focus op herkenbare vorm en compacte afwerking.',
+        image: '/assets/crochet/crochet-1.jpg',
+        alt: 'Eevee crochet keychain',
       },
       {
-        title: 'Visuele sfeer',
-        text:
-          'Ik werk graag met moodboards, kleurpaletten en typografie om een duidelijke sfeer neer te zetten. Voor dit portfolio vertrek ik vanuit een donkere, paarse stijl met glasachtige panelen en rustige contrasten. Die stijl past bij mijn eerdere dashboardproject, maar wordt hier toegepast op een professionele portfoliosite.',
+        title: 'Christmas bunny',
+        description: 'Een afgewerkt crochet project met feestelijke details en een zachte handmade uitstraling.',
+        image: '/assets/crochet/crochet-2.jpg',
+        alt: 'Christmas bunny crochet project',
       },
       {
-        title: 'Leren door projecten',
-        text:
-          'Ik leer het meest door concrete projecten te maken en daarna kritisch terug te kijken. Wat was duidelijk voor de gebruiker? Waar werd de code rommelig? Welke feedback kwam terug? Door die vragen te stellen, probeer ik elk project bewuster aan te pakken dan het vorige.',
+        title: 'Bunny plush',
+        description: 'Een grotere plush waarbij vorm, verhoudingen en afwerking belangrijk waren.',
+        image: '/assets/crochet/crochet-3.jpg',
+        alt: 'Bunny plush crochet project',
       },
     ],
   },
